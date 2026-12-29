@@ -1,6 +1,6 @@
 # Arc Style Sidebar
 
-Gives [Zen Browser](https://zen-browser.app) the Arc look: a **full-height sidebar** that slides out over the URL bar and bookmarks bar.
+Gives [Zen Browser](https://zen-browser.app) the Arc look: a **full-height sidebar** that slides out over the URL bar.
 
 **Made for:** macOS, **Multiple Toolbars** layout, **Compact Mode** with the sidebar hidden.
 
@@ -11,8 +11,7 @@ Gives [Zen Browser](https://zen-browser.app) the Arc look: a **full-height sideb
 ## Features
 
 - Full-height sidebar in compact mode
-- Sidebar access during fullscreen video, on the left or right side
-- Bookmarks aligned left, center or right
+- Sidebar access during fullscreen video, on the left or right side, in either toolbar layout
 - Optional script that moves the macOS traffic lights into the sidebar
 
 ## Install
@@ -41,7 +40,6 @@ Open **Settings > Zen Mods**, then click the gear icon on this mod.
 |---|---|---|
 | Full-height sidebar | Sidebar runs from the top of the window to the bottom, over the toolbars | On |
 | Sidebar over fullscreen video | Hover the screen edge during fullscreen video to show the sidebar | On |
-| Bookmarks position | Left, Center or Right | Left |
 
 ## Update
 
@@ -56,5 +54,5 @@ To remove the traffic light script, delete it from `chrome/JS` (if you added it 
 ## Notes
 
 - Without the optional script, the window buttons stay in the top toolbar.
-- Not meant for the Single Toolbar layout.
+- Full-height sidebar is for the Multiple Toolbars layout. The fullscreen video option works with Single Toolbar too.
 - Only tested on macOS.

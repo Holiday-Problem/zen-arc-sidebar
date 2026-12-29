@@ -1,7 +1,7 @@
 {
   "id": "arc-style-sidebar",
   "name": "Arc Style Sidebar",
-  "description": "Arc-style, full-height sidebar for compact mode, featuring multiple toolbars, bookmark alignment, and sidebar accessibility while watching videos in fullscreen mode.",
+  "description": "Arc-style full-height sidebar for compact mode, with sidebar access in fullscreen video.",
   "author": "Holiday-Problem",
   "version": "1.0.0",
   "enabled": true,

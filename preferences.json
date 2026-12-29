@@ -10,21 +10,5 @@
     "label": "Sidebar over fullscreen video",
     "type": "checkbox",
     "defaultValue": true
-  },
-  {
-    "property": "arc.bookmarks.align",
-    "label": "Bookmarks position",
-    "type": "dropdown",
-    "placeholder": "Left",
-    "options": [
-      {
-        "label": "Center",
-        "value": "center"
-      },
-      {
-        "label": "Right",
-        "value": "right"
-      }
-    ]
   }
 ]

@@ -22,8 +22,8 @@
 }
 
 @media -moz-pref("arc.sidebar.video-fullscreen") {
-/* Fullscreen video: hover the left edge to reveal the sidebar */
-:root[zen-compact-mode="true"][inDOMFullscreen]:not([zen-single-toolbar="true"]) {
+/* Fullscreen video: hover the left edge to reveal the sidebar (any toolbar layout) */
+:root[inDOMFullscreen] {
   #navigator-toolbox {
     visibility: visible !important;
     position: fixed !important;
@@ -64,22 +64,11 @@
 }
 
 /* Same, with the sidebar on the right */
-:root[zen-compact-mode="true"][inDOMFullscreen][zen-right-side="true"]:not([zen-single-toolbar="true"]) {
+:root[inDOMFullscreen][zen-right-side="true"] {
   #navigator-toolbox {
     --arc-hidden: calc(100% - 2px);
     left: auto !important;
     right: 0 !important;
   }
 }
-}
-
-/* === Bookmarks === */
-:root:has(#theme-Arc-Style-Sidebar[arc-bookmarks-align="center"]) #PlacesToolbarItems {
-  display: flex !important;
-  justify-content: safe center !important;
-}
-
-:root:has(#theme-Arc-Style-Sidebar[arc-bookmarks-align="right"]) #PlacesToolbarItems {
-  display: flex !important;
-  justify-content: safe flex-end !important;
 }
