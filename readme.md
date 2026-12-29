@@ -4,8 +4,11 @@ Gives [Zen Browser](https://zen-browser.app) the Arc look: a **full-height sideb
 
 **Made for:** macOS, **Multiple Toolbars** layout, **Single Toolbars** layout, **Compact Mode** with the sidebar hidden.
 
-<img width="2832" height="1796" alt="image" src="https://github.com/user-attachments/assets/27d05559-189f-4e31-82ec-b03ab4e53bfe" />
-<img width="1296" height="1744" alt="Screenshot 2026-12-29 at 1 30 12 PM" src="https://github.com/user-attachments/assets/2fbc17f8-6cab-4ccc-b01e-a4285a07a735" />
+
+<img width="770" height="867" alt="file-08a223d7da077130f32d7e2f5fd0908f" src="https://github.com/user-attachments/assets/6e5d3cec-b200-45bb-8915-9fbc5f56dcf6" />
+<img width="2832" height="1796" alt="file-1ba09f21a326083537d12ad8cfa197c7" src="https://github.com/user-attachments/assets/4dc93b4e-3d60-4bc3-bf6d-edd8a11537a2" />
+
+
 
 
 ## Features
