@@ -2,11 +2,11 @@
 
 Gives [Zen Browser](https://zen-browser.app) the Arc look: a **full-height sidebar** that slides out over the URL bar.
 
-**Made for:** macOS, **Multiple Toolbars** layout, **Compact Mode** with the sidebar hidden.
+**Made for:** macOS, **Multiple Toolbars** layout, **Single Toolbars** layout, **Compact Mode** with the sidebar hidden.
 
-<!-- Add a screenshot at images/sidebar.png, then remove these comment markers:
-![Sidebar open](images/sidebar.png)
--->
+<img width="2832" height="1796" alt="image" src="https://github.com/user-attachments/assets/27d05559-189f-4e31-82ec-b03ab4e53bfe" />
+<img width="1296" height="1744" alt="Screenshot 2026-12-29 at 1 30 12 PM" src="https://github.com/user-attachments/assets/2fbc17f8-6cab-4ccc-b01e-a4285a07a735" />
+
 
 ## Features
 
